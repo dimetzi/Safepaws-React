@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "SafePaws Center",
+    "city": "Athens",
+    "address_line": "Ermou 10"
+  },
+  {
+    "id": 2,
+    "name": "Happy Tails",
+    "city": "Thessaloniki",
+    "address_line": "Tsimiski 25"
+  },
+  {
+    "id": 3,
+    "name": "Paw Haven",
+    "city": "Patras",
+    "address_line": "Korinthou 42"
+  },
+  {
+    "id": 4,
+    "name": "Animal Care",
+    "city": "Heraklion",
+    "address_line": "25th August Street 8"
+  },
+  {
+    "id": 5,
+    "name": "Four Paws",
+    "city": "Larissa",
+    "address_line": "Koumoundourou 15"
+  }
+]
