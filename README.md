@@ -25,6 +25,3 @@ Installation
 npm install
 npm run dev
 
-<p align="center">
-  <em>Created for learning purposes.</em>
-</p>
