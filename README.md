@@ -1,27 +1,5 @@
 🐾 SafePaws
 
-<p align="center">
-  <strong>React Project – Coding Factory</strong>
-</p>
+<p>A simple React application for displaying and managing animal care locations. Users can search, sort and add locations to their favorites.</p>
 
-About
-
-A simple React application for displaying and managing animal care locations.
-
-Features
-
-View locations
-
-Search and sort locations
-
-Manage favorite locations
-
-Technologies
-
-React · JavaScript · Redux Toolkit · Material UI · CSS · Vite
-
-Installation
-
-npm install
-npm run dev
-
+<p>The project uses React Hooks (<code>useState</code>, <code>useEffect</code>, <code>useMemo</code>) and Redux Toolkit for state management.</p>
